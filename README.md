@@ -1,4 +1,4 @@
 # first-repo
 this my first repo
 <br>
-Auther Arshad Iqbal
+Auther Arshad Iqbal(khan)
